@@ -1,4 +1,3 @@
-# Sales-Analysis-Project
  👋 Hi, I'm a Data Analyst passionate about turning raw data into meaningful insights that support better business decisions.
 
 📊 **My Skills**
@@ -17,6 +16,5 @@
 🚀 **My Goals**
 I'm continuously improving my analytical and technical skills by working on practical projects and building a portfolio that demonstrates my ability to solve real-world business problems.
 
-🤝 I'm open to entry-level data analyst opportunities, internships, and collaborations.
+🤝 Connect with me on LinkedIn: https://www.linkedin.com/in/celestina-ashimi-1452a6252?
 
-📍 Based in Nigeria.
